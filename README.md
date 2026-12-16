@@ -1,13 +1,11 @@
-# Hello, curious minds! ☕
+# Greetings, curious minds! ☕
 ### A philomath with a soft spot for hard questions. ✨
 
-[![Research](https://img.shields.io/badge/Research-Causal%20AI-8B5CF6?style=for-the-badge)](https://github.com/hanianaluee)
-[![LLMs](https://img.shields.io/badge/Focus-LLMs-6366F1?style=for-the-badge)](https://github.com/hanianaluee)
-[![Trustworthy AI](https://img.shields.io/badge/Interest-Trustworthy%20AI-2563EB?style=for-the-badge)](https://github.com/hanianaluee)
+
 
 ---
 
-## 🧠 About Me
+## 🧠 Me?
 
 I'm a master's student in Applied Mathematics, exploring the fascinating intersection of Data Science and Artificial Intelligence.
 
