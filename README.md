@@ -1,7 +1,10 @@
 # Hi, I'm Haniyeh Analouei (:
 
-### MSc Student in Data Science & Artificial Intelligence
-**Sharif University of Technology**
+### A philomath with a soft spot for hard questions. ✨
+
+Collecting questions, connecting dots, and occasionally getting lost in rabbit holes.
+
+Currently exploring the curious world of Causality, AI, and Language Models.
 
 [![Research](https://img.shields.io/badge/Research-Causal%20AI-8B5CF6?style=for-the-badge)](https://github.com/hanianaluee)
 [![LLMs](https://img.shields.io/badge/Focus-LLMs-6366F1?style=for-the-badge)](https://github.com/hanianaluee)
