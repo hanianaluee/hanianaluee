@@ -1,10 +1,5 @@
-# Hi, I'm Haniyeh Analouei (:
-
+# Hello, curious minds! ☕
 ### A philomath with a soft spot for hard questions. ✨
-
-Collecting questions, connecting dots, and occasionally getting lost in rabbit holes.
-
-Currently exploring the curious world of Causality, AI, and Language Models.
 
 [![Research](https://img.shields.io/badge/Research-Causal%20AI-8B5CF6?style=for-the-badge)](https://github.com/hanianaluee)
 [![LLMs](https://img.shields.io/badge/Focus-LLMs-6366F1?style=for-the-badge)](https://github.com/hanianaluee)
@@ -14,11 +9,18 @@ Currently exploring the curious world of Causality, AI, and Language Models.
 
 ## 🧠 About Me
 
-I am an MSc student in Data Science and Artificial Intelligence at Sharif University of Technology, interested in the theoretical foundations of machine learning and trustworthy artificial intelligence.
+I'm a master's student in Applied Mathematics, exploring the fascinating intersection of Data Science and Artificial Intelligence.
 
-My research interests lie at the intersection of causal inference, trustworthy AI, and large language models, with a particular focus on understanding the mechanisms underlying truthful and untruthful model behavior.
+A philomath by nature, I collect questions, chase ideas, connect seemingly unrelated dots, and occasionally disappear into mathematical rabbit holes.
 
-## 🔬 Research Interests
+I'm particularly curious about the *why* behind intelligent systems:
+Why do language models hallucinate? What makes their decisions trustworthy? And can we uncover the causal mechanisms hidden behind their outputs?
+
+Currently wandering through the worlds of **Causal Inference, Trustworthy AI, and Large Language Models** — one question at a time.
+
+**P.S.** I believe the best research often starts with a simple question, a stubborn curiosity, and way too many open tabs. :) 
+
+## 🔬 What Keeps Me Curious
 
 ![Causal Inference](https://img.shields.io/badge/Causal_Inference-6C63FF?style=for-the-badge)
 ![Trustworthy AI](https://img.shields.io/badge/Trustworthy_AI-8A63D2?style=for-the-badge)
@@ -27,7 +29,7 @@ My research interests lie at the intersection of causal inference, trustworthy A
 ![Explainable AI](https://img.shields.io/badge/Explainable_AI-0D9488?style=for-the-badge)
 ![Causal ML](https://img.shields.io/badge/Causal_ML-9B59B6?style=for-the-badge)
 
-## 🚀 Current Research
+## 🧩 My Current Rabbit Holes
 
 ### Causal Analysis of Truthfulness in Large Language Models
 
@@ -45,11 +47,11 @@ Investigating the causal factors underlying truthful and untruthful behaviors in
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 📚 Academic Interests
+## 📚 Academic Journey
 
 I am particularly interested in understanding not only what machine learning models predict, but also why they make particular predictions and whether their internal mechanisms support reliable behavior.
 
-## 📬 Contact
+## 📬 Let's Exchange Ideas
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hanianalue@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hani-analuei-216a6b25b)
