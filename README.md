@@ -53,7 +53,7 @@ I am particularly interested in understanding not only what machine learning mod
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](YOUR_TELEGRAM_URL)
-[![My CV](https://img.shields.io/badge/My_CV-8A63D2?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/hanianaluee/CV)
+[![My CV](https://img.shields.io/badge/My_CV-8A63D2?style=for-the-badge&logo=readthedocs&logoColor=white)](https://drive.google.com/file/d/1BAqZapDwb03fn4bthG2Dorg352griRra/view?usp=drive_link)
 
 <p align="center">
   <i>Understanding. Reasoning. Building Trust.</i>
