@@ -48,11 +48,9 @@ I am particularly interested in understanding not only what machine learning mod
 
 ## 📬 Contact
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](YOUR_TELEGRAM_URL)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hanianalue@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hani-analuei-216a6b25b)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Hanianalue)
 [![My CV](https://img.shields.io/badge/My_CV-8A63D2?style=for-the-badge&logo=readthedocs&logoColor=white)](https://drive.google.com/file/d/1BAqZapDwb03fn4bthG2Dorg352griRra/view?usp=drive_link)
 
 <p align="center">
