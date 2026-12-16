@@ -1,7 +1,5 @@
 # Hi, I'm Haniyeh Analouei (:
-<p align="center">
-  <img src="banner.gif" width="100%" />
-</p>
+
 ### MSc Student in Data Science & Artificial Intelligence
 **Sharif University of Technology**
 
