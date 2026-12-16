@@ -27,7 +27,7 @@ Currently wandering through the worlds of **Causal Inference, Trustworthy AI, an
 ![Explainable AI](https://img.shields.io/badge/Explainable_AI-0D9488?style=for-the-badge)
 ![Causal ML](https://img.shields.io/badge/Causal_ML-9B59B6?style=for-the-badge)
 
-## 🧩 My Current Rabbit Holes
+## 💡 My Current Rabbit Holes
 
 ### Causal Analysis of Truthfulness in Large Language Models
 
